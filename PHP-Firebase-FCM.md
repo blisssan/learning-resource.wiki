@@ -1,3 +1,5 @@
+Extracted from [firebase-php docs](https://firebase-php.readthedocs.io/en/stable/cloud-messaging.html#send-messages-to-multiple-devices-multicast)
+
 Steps to send Push Notification
 
 1. composer require kreait/firebase-php
