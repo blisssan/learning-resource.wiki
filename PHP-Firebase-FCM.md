@@ -17,3 +17,23 @@ $firebase = (new Factory)
       ->withServiceAccount($serviceAccount)
       ->create();
 ```
+
+3. Initialise messaging & message
+
+```
+$messaging = $firebase->getMessaging();
+$title = "New Work Order Allocated"; // title could be any text
+$message = "#WO-000145 has to be delivered today";
+$data = [
+    'primary' => $id,
+    'type' => 'workorder',
+    'target' => $anyObject,
+];
+
+$notification = Notification::fromArray([
+    'title' => $title,
+    'body' => $message,
+    'data' => $data
+]);
+
+```
