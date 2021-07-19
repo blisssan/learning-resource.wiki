@@ -2,7 +2,8 @@ Steps to send Push Notification
 
 1. composer require kreait/firebase-php
 
-2. `
+2. 
+  `
    require __DIR__ . '/vendor/autoload.php';
 
    use Kreait\Firebase\Factory;
@@ -14,4 +15,4 @@ Steps to send Push Notification
    $firebase = (new Factory)
       ->withServiceAccount($serviceAccount)
       ->create();
-`
+  `
