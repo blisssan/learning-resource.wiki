@@ -33,4 +33,4 @@
 14. The devices will receive, the push notification & show notification in notification area (if app is not open). If app is Open, we can decide how to display the notification.
 
 ##### Optional Logout Scenario
-15. If you decide not to send push notification to a device after user logs out. Then you can provide another POST API to logout which will optionally receive device id (the same that was sent during the token API call). When user clicks logout button App will call this api. In this API, you can delete the token associated for the user on that device by using the device id.
+15. If you decide not to send push notification to a device after user logs out. Then you can provide another POST API to logout which will optionally receive device id (the same that was sent during the token API call). When user clicks logout button, the App will call this api. In this API, you can delete the token associated for the user on that device by using the device id.
